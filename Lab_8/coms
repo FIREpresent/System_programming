@@ -1,0 +1,8 @@
+fasm server.asm server.o
+ld server.o -lc -lncurses -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o server
+
+fasm client.asm client.o
+ld client.o -lc -lncurses -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o client
+
+fasm server.asm server.o && ld server.o -lc -lncurses -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o server
+fasm client.asm client.o && ld client.o -lc -lncurses -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o client

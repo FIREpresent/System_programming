@@ -1,0 +1,14 @@
+fasm z1.asm z1.o && ld z1.o -o lab5_1
+fasm z2.asm z2.o && ld z2.o -o lab5_2
+fasm z.asm z.o
+gcc z.o -o lab6 -lncurses -no-pie
+
+fasm lab7_1.asm lab7_1.o
+ld lab7_1.o -o lab7_1
+./lab7_1
+
+fasm lab7_2.asm lab7_2.o
+ld lab7_2.o -o lab7_2
+./lab7_2
+
+fasm main_parallel.asm main_parallel.o && gcc main_parallel.o -o main_parallel -lncursesw -no-pie -nostartfiles -Wl,-z,noexecstack && ./main_parallel
